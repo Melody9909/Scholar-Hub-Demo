@@ -5,3 +5,15 @@ dist/
 !.env.example
 *.local
 *.log
+
+# Private portfolio review material and original source documents
+/docs/product-portfolio/00_内部校验清单.md
+**/*Project_Proposal*.pdf
+**/*final_report*.pdf
+**/邮箱.docx
+**/*会议记录*
+**/*meeting-minutes*
+**/*meeting_minutes*
+**/*简历*
+**/宋丽铭*.pdf
+/docs/product-portfolio/internal/
